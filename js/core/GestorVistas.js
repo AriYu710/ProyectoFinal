@@ -21,5 +21,5 @@ export class GestorVistas{
             this.alCambiar(vista);
         }
     }
-
+//nombre
 }
