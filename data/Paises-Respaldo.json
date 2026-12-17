@@ -1,0 +1,8 @@
+[
+  { "codigo": "MX", "nombre": "México", "moneda": "MXN", "locale": "es-MX", "tasaRespaldoMXN": 1 },
+  { "codigo": "US", "nombre": "Estados Unidos", "moneda": "USD", "locale": "en-US", "tasaRespaldoMXN": 0.05 },
+  { "codigo": "ES", "nombre": "España / Zona Euro", "moneda": "EUR", "locale": "es-ES", "tasaRespaldoMXN": 0.046 },
+  { "codigo": "CO", "nombre": "Colombia", "moneda": "COP", "locale": "es-CO", "tasaRespaldoMXN": 210 },
+  { "codigo": "CL", "nombre": "Chile", "moneda": "CLP", "locale": "es-CL", "tasaRespaldoMXN": 48 },
+  { "codigo": "AR", "nombre": "Argentina", "moneda": "ARS", "locale": "es-AR", "tasaRespaldoMXN": 50 }
+]

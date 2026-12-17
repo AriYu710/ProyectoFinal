@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa de alta Costura Silenciosa</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/layaut.css" />
+    <link rel="stylesheet" href="css/componentes.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+    <div id="app" class="app-shell">
+        <header class="encabezado" role="banner">
+            <div class="marca-bloque">
+                <span class="marca-eyebrow">Alta costura : GALA / NOVIAS / XV </span>
+                <h1 id="titulo-marca" class="marca-titulo">Ayeyin Couture</h1>
+            </div>
+            <button id="btn-menu-movil" class="btn btn-secundario solo-movil" type="button"
+            aria-expanded="false" aria-controls="panel-navegacion">Menu</button>
+
+            <nav id="panel-navegacion" class="navegacion" aria-label="Navegación principal">
+
+                <div>
+                    <button class="nav-btn" type="button" data-ruta="inicio">Inicio</button>
+                   <!---<button class="nav-btn" type="button" data-ruta="colecciones">Colecciones</button>--->
+                    <button class="nav-btn" type="button" data-ruta="catalogo">Catalogo</button>
+                    <button class="nav-btn" type="button" data-ruta="atelier">Atelier</button>
+                    <button class="nav-btn" type="button" data-ruta="editorial">Editorial</button>
+                    <button class="nav-btn" type="button" data-ruta="citas">Citas</button>
+                    <button class="nav-btn" type="button" data-ruta="mi-espacio">Mi espacio</button>
+                    <button class="nav-btn nav-destacado" type="button" data-ruta="innovacion">Asesor de estilo</button>
+                </div>
+
+                <div class="menu-admin">
+                    <button id="btn-modo-admin" class="btn btn-acento" type="button" data-ruta="backstage">Backstage</button>
+                </div>
+            </nav>
+        </header>
+        <main id="contenedor-principal" class="panel-principal" tabindex="-1" aria-live="polite"></main>
+        <footer id="barra-estado" class="barra-estado" role="contentinfo">
+            <span id="estado-visita"></span>
+            <span id="estado-modo"></span>
+        </footer>
+    </div>
+    
+</body>
+</html>

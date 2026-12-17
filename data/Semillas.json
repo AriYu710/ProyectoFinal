@@ -1,0 +1,592 @@
+{
+    "colecciones": [
+        {
+            "id": "COL-G1",
+            "nombre": "Noche Imperial",
+            "division": "Gala",
+            "temporada": "Otoño/Invierno",
+            "anio": 2026,
+            "descripcion": "Siluetas arquitectónicas, terciopelos y bordados metálicos para veladas formales.",
+            "activo": true
+        },
+        {
+            "id": "COL-G2",
+            "nombre": "Solsticio Dorado",
+            "division": "Gala",
+            "temporada": "Primavera/Verano",
+            "anio": 2026,
+            "descripcion": "Caídas fluidas en seda y satén con escotes limpios y movimiento natural.",
+            "activo": true
+        },
+        {
+            "id": "COL-N1",
+            "nombre": "Jardín de Alabastro",
+            "division": "Novia",
+            "temporada": "Primavera/Verano",
+            "anio": 2026,
+            "descripcion": "Encajes artesanales en relieve y faldas de inspiración botánica.",
+            "activo": true
+        },
+        {
+            "id": "COL-N2",
+            "nombre": "Promesa Eterna",
+            "division": "Novia",
+            "temporada": "Otoño/Invierno",
+            "anio": 2026,
+            "descripcion": "Cortes estructurados en mikado y crepé con acabados atemporales.",
+            "activo": true
+        },
+        {
+            "id": "COL-X1",
+            "nombre": "Sueño Estelar",
+            "division": "XV",
+            "temporada": "Anual",
+            "anio": 2026,
+            "descripcion": "Volúmenes clásicos en tul bordado con corsetería de precisión.",
+            "activo": true
+        },
+        {
+            "id": "COL-X2",
+            "nombre": "Jardín Encantado",
+            "division": "XV",
+            "temporada": "Primavera/Verano",
+            "anio": 2026,
+            "descripcion": "Diseños versátiles con sobrefaldas desmontables y detalles florales.",
+            "activo": true
+        }
+    ],
+    "prendas": [
+        {
+            "id": "HC-001",
+            "nombre": "Vestido Nocturne",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala1.jpeg",
+                "./js/assets/img/Gala2.jpeg"
+            ],
+            "categoria": "Gala",
+            "coleccionId": "COL-G1",
+            "descripcion": "Corte sirena asimétrico con bordado sutil en contorno.",
+            "material": "Seda",
+            "color": "Negro",
+            "silueta": "Sirena",
+            "precioBase": 24500,
+            "disponibilidad": "Sobre pedido",
+            "activo": true
+        },
+        {
+            "id": "HC-002",
+            "nombre": "Vestido Aurelia",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala3.jpeg",
+                "./js/assets/img/Gala4.jpeg"
+            ],
+            "categoria": "Gala",
+            "coleccionId": "COL-G2",
+            "descripcion": "Columna en satén con drapeado lateral y abertura discreta.",
+            "material": "Satén",
+            "color": "Champagne",
+            "silueta": "Columna",
+            "precioBase": 22000,
+            "disponibilidad": "Disponible",
+            "activo": true
+        },
+        {
+            "id": "HC-003",
+            "nombre": "Traje Imperial",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala5.jpeg",
+                "./js/assets/img/Gala6.jpeg"
+            ],
+            "categoria": "Sastrería",
+            "coleccionId": "COL-G1",
+            "descripcion": "Conjunto de sastrería formal con solapa estructurada.",
+            "material": "Terciopelo",
+            "color": "Borgoña",
+            "silueta": "Recta",
+            "precioBase": 26800,
+            "disponibilidad": "Sobre pedido",
+            "activo": true
+        },
+        {
+            "id": "HC-004",
+            "nombre": "Vestido Brisa Marina",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala7.jpeg",
+                "./js/assets/img/Gala8.jpeg"
+            ],
+            "categoria": "Cóctel",
+            "coleccionId": "COL-G2",
+            "descripcion": "Largo midi en gasa plisada con caída ligera.",
+            "material": "Gasa",
+            "color": "Azul marino",
+            "silueta": "Línea A",
+            "precioBase": 18500,
+            "disponibilidad": "Disponible",
+            "activo": true
+        },
+        {
+            "id": "HC-005",
+            "nombre": "Vestido Velada",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala9.jpeg",
+                "./js/assets/img/Gala10.jpeg"
+            ],
+            "categoria": "Gala",
+            "coleccionId": "COL-G1",
+            "descripcion": "Espalda descubierta con caída limpia y acabado mate.",
+            "material": "Crepé",
+            "color": "Negro",
+            "silueta": "Columna",
+            "precioBase": 23200,
+            "disponibilidad": "Sobre pedido",
+            "activo": true
+        },
+        {
+            "id": "HC-006",
+            "nombre": "Vestido Ámbar",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala11.jpeg",
+                "./js/assets/img/Gala12.jpeg"
+            ],
+            "categoria": "Gala",
+            "coleccionId": "COL-G2",
+            "descripcion": "Silueta envolvente con cintura marcada y manga larga.",
+            "material": "Seda",
+            "color": "Ámbar",
+            "silueta": "Sirena",
+            "precioBase": 25400,
+            "disponibilidad": "Disponible",
+            "activo": true
+        },
+        {
+            "id": "HC-007",
+            "nombre": "Vestido Monolito",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala13.jpeg",
+                "./js/assets/img/Gala14.jpeg"
+            ],
+            "categoria": "Gala",
+            "coleccionId": "COL-G1",
+            "descripcion": "Corte recto con costura central y cauda corta.",
+            "material": "Mikado",
+            "color": "Carbón",
+            "silueta": "Recta",
+            "precioBase": 27900,
+            "disponibilidad": "Sobre pedido",
+            "activo": true
+        },
+        {
+            "id": "HC-008",
+            "nombre": "Vestido Serena",
+            "division": "Gala",
+            "imagenes": [
+                "./js/assets/img/Gala15.jpeg",
+                "./js/assets/img/Gala16.jpeg"
+            ],
+            "categoria": "Cóctel",
+            "coleccionId": "COL-G2",
+            "descripcion": "Escote barco y falda con movimiento suave.",
+            "material": "Organza",
+            "color": "Perla",
+            "silueta": "Línea A",
+            "precioBase": 19800,
+            "disponibilidad": "Disponible",
+            "activo": true
+        },
+        {
+            "id": "BR-001",
+            "nombre": "Vestido Céleste",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias1.jpeg",
+                "./js/assets/img/Novias12.jpeg"
+            ],
+            "categoria": "Ceremonia",
+            "coleccionId": "COL-N1",
+            "descripcion": "Línea A con encaje floral artesanal y cola catedral.",
+            "material": "Encaje",
+            "color": "Marfil",
+            "silueta": "Línea A",
+            "precioBase": 39000,
+            "disponibilidad": "Sobre pedido",
+            "tipoCola": "Catedral",
+            "escote": "Corazón",
+            "activo": true
+        },
+        {
+            "id": "BR-002",
+            "nombre": "Vestido Alba Pura",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias2.jpeg",
+                "./js/assets/img/Novias22.jpeg"
+            ],
+            "categoria": "Ceremonia",
+            "coleccionId": "COL-N2",
+            "descripcion": "Corsé estructurado en mikado con cola capilla.",
+            "material": "Mikado",
+            "color": "Blanco",
+            "silueta": "Princesa",
+            "precioBase": 42500,
+            "disponibilidad": "Sobre pedido",
+            "tipoCola": "Capilla",
+            "escote": "Barco",
+            "activo": true
+        },
+        {
+            "id": "BR-003",
+            "nombre": "Vestido Lirio Civil",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias3.jpeg",
+                "./js/assets/img/Novias32.jpeg"
+            ],
+            "categoria": "Civil",
+            "coleccionId": "COL-N2",
+            "descripcion": "Diseño sobrio en crepé con caída fluida.",
+            "material": "Crepé",
+            "color": "Marfil",
+            "silueta": "Columna",
+            "precioBase": 27500,
+            "disponibilidad": "Disponible",
+            "tipoCola": "Barrido",
+            "escote": "Cuadrado",
+            "activo": true
+        },
+        {
+            "id": "BR-004",
+            "nombre": "Vestido Rocío de Tul",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias4.jpeg",
+                "./js/assets/img/Novias42.jpeg"
+            ],
+            "categoria": "Recepción",
+            "coleccionId": "COL-N1",
+            "descripcion": "Falda vaporosa de tul sedoso con transparencias sutiles.",
+            "material": "Tul",
+            "color": "Blanco",
+            "silueta": "Línea A",
+            "precioBase": 35800,
+            "disponibilidad": "Sobre pedido",
+            "tipoCola": "Capilla",
+            "escote": "Ilusión",
+            "activo": true
+        },
+        {
+            "id": "BR-005",
+            "nombre": "Vestido Bruma",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias5.jpeg",
+                "./js/assets/img/Novias52.jpeg"
+            ],
+            "categoria": "Ceremonia",
+            "coleccionId": "COL-N1",
+            "descripcion": "Encaje botánico en cuerpo y manga larga de gasa.",
+            "material": "Encaje",
+            "color": "Marfil",
+            "silueta": "Sirena",
+            "precioBase": 37400,
+            "disponibilidad": "Sobre pedido",
+            "tipoCola": "Capilla",
+            "escote": "Redondo",
+            "activo": true
+        },
+        {
+            "id": "BR-006",
+            "nombre": "Vestido Velo de Luz",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias6.jpeg",
+                "./js/assets/img/Novia62.jpeg"
+            ],
+            "categoria": "Ceremonia",
+            "coleccionId": "COL-N2",
+            "descripcion": "Satén nupcial con drapeado suave en cintura.",
+            "material": "Satén",
+            "color": "Blanco",
+            "silueta": "Columna",
+            "precioBase": 34900,
+            "disponibilidad": "Disponible",
+            "tipoCola": "Barrido",
+            "escote": "V",
+            "activo": true
+        },
+        {
+            "id": "BR-007",
+            "nombre": "Vestido Jazmín",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias7.jpeg",
+                "./js/assets/img/Novia72.jpeg"
+            ],
+            "categoria": "Civil",
+            "coleccionId": "COL-N1",
+            "descripcion": "Corte midi estructurado con botonadura en espalda.",
+            "material": "Mikado",
+            "color": "Marfil",
+            "silueta": "Recta",
+            "precioBase": 28900,
+            "disponibilidad": "Disponible",
+            "tipoCola": "Sin cola",
+            "escote": "Cuadrado",
+            "activo": true
+        },
+        {
+            "id": "BR-008",
+            "nombre": "Vestido Nube Real",
+            "division": "Novia",
+            "imagenes": [
+                "./js/assets/img/Novias8.jpeg",
+                "./js/assets/img/Novias82.jpeg"
+            ],
+            "categoria": "Ceremonia",
+            "coleccionId": "COL-N2",
+            "descripcion": "Falda amplia con cauda larga y escote definido.",
+            "material": "Organza",
+            "color": "Blanco",
+            "silueta": "Princesa",
+            "precioBase": 44000,
+            "disponibilidad": "Sobre pedido",
+            "tipoCola": "Catedral",
+            "escote": "Corazón",
+            "activo": true
+        },
+        {
+            "id": "XV-001",
+            "nombre": "Vestido Aurora Boreal",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV1.jpeg",
+                "./js/assets/img/1XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Falda amplia de tul bordado con corsé estructurado.",
+            "material": "Tul bordado",
+            "color": "Rosa",
+            "silueta": "Princesa",
+            "precioBase": 28000,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Celestial Dreams",
+            "activo": true
+        },
+        {
+            "id": "XV-002",
+            "nombre": "Vestido Estrella del Alba",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV2.jpeg",
+                "./js/assets/img/2XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Organza luminosa con corset de varillas visibles.",
+            "material": "Organza",
+            "color": "Azul cielo",
+            "silueta": "Princesa",
+            "precioBase": 31200,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Royal Princess",
+            "activo": true
+        },
+        {
+            "id": "XV-003",
+            "nombre": "Vestido Dalia Primavera",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV3.jpeg",
+                "./js/assets/img/3XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Falda con capas de tul y sobrefalda desmontable.",
+            "material": "Tul",
+            "color": "Lila",
+            "silueta": "Línea A",
+            "precioBase": 29500,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Floral Fantasy",
+            "activo": true
+        },
+        {
+            "id": "XV-004",
+            "nombre": "Vestido Reina de Cristal",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV4.jpeg",
+                "./js/assets/img/4XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Corsé en satén con volumen clásico en falda.",
+            "material": "Satén",
+            "color": "Esmeralda",
+            "silueta": "Princesa",
+            "precioBase": 33000,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Royal Princess",
+            "activo": true
+        },
+        {
+            "id": "XV-005",
+            "nombre": "Vestido Constelación",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV5.jpeg",
+                "./js/assets/img/5XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Tul con destellos discretos y caída uniforme.",
+            "material": "Tul",
+            "color": "Azul noche",
+            "silueta": "Princesa",
+            "precioBase": 30400,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Celestial Dreams",
+            "activo": true
+        },
+        {
+            "id": "XV-006",
+            "nombre": "Vestido Peonía",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV6.jpeg",
+                "./js/assets/img/6XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Diseño romántico en organza con cintura definida.",
+            "material": "Organza",
+            "color": "Coral",
+            "silueta": "Línea A",
+            "precioBase": 27800,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Floral Fantasy",
+            "activo": true
+        },
+        {
+            "id": "XV-007",
+            "nombre": "Vestido Lucero",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV7.jpeg",
+                "./js/assets/img/7XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Corsé bordado y falda ligera con movimiento.",
+            "material": "Tul bordado",
+            "color": "Lavanda",
+            "silueta": "Princesa",
+            "precioBase": 31900,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Celestial Dreams",
+            "activo": true
+        },
+        {
+            "id": "XV-008",
+            "nombre": "Vestido Jardín Real",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV8.jpeg",
+                "./js/assets/img/8XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Falda con volumen graduado y tirantes finos.",
+            "material": "Satén",
+            "color": "Rosa",
+            "silueta": "Princesa",
+            "precioBase": 32400,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Royal Princess",
+            "activo": true
+        },
+        {
+            "id": "XV-009",
+            "nombre": "Vestido Alborada",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV9.jpeg",
+                "./js/assets/img/9XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Silueta de princesa con escote corazón y tul suave.",
+            "material": "Tul",
+            "color": "Durazno",
+            "silueta": "Princesa",
+            "precioBase": 28600,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Clásica",
+            "activo": true
+        },
+        {
+            "id": "XV-010",
+            "nombre": "Vestido Violeta",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV10.jpeg",
+                "./js/assets/img/10XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Corsé entallado con falda desmontable para recepción.",
+            "material": "Organza",
+            "color": "Violeta",
+            "silueta": "Línea A",
+            "precioBase": 30900,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Floral Fantasy",
+            "activo": true
+        },
+        {
+            "id": "XV-011",
+            "nombre": "Vestido Galaxia",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV11.jpeg",
+                "./js/assets/img/11XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X1",
+            "descripcion": "Estructura clásica de alta costura para celebración.",
+            "material": "Tul bordado",
+            "color": "Plata",
+            "silueta": "Princesa",
+            "precioBase": 34200,
+            "disponibilidad": "Sobre pedido",
+            "lineaTematica": "Celestial Dreams",
+            "activo": true
+        },
+        {
+            "id": "XV-012",
+            "nombre": "Vestido Magnolia",
+            "division": "XV",
+            "imagenes": [
+                "./js/assets/img/XV12.jpeg",
+                "./js/assets/img/12XV.jpeg"
+            ],
+            "categoria": "Quinceañera",
+            "coleccionId": "COL-X2",
+            "descripcion": "Falda de tul en tonos suaves con corsé limpio.",
+            "material": "Tul",
+            "color": "Marfil",
+            "silueta": "Princesa",
+            "precioBase": 29100,
+            "disponibilidad": "Disponible",
+            "lineaTematica": "Clásica",
+            "activo": true
+        }
+    ]
+}
