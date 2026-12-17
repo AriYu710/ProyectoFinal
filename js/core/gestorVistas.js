@@ -1,4 +1,4 @@
-export class GestorVistas{
+export class gestorVistas{
 
     constructor(contenedor, vistas, alCambiar=null){
         this.contenedor=contenedor;
@@ -21,5 +21,5 @@ export class GestorVistas{
             this.alCambiar(vista);
         }
     }
-//nombre
+
 }

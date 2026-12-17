@@ -1,4 +1,4 @@
-export class EstadoApp {
+export class estadoApp {
   constructor(opciones = "inicio") {
     const esObjeto = typeof opciones === "object" && opciones !== null;
     this.rutaActual = esObjeto ? (opciones.rutaInicial || "inicio") : opciones;
